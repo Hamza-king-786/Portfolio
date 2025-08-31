@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hamza — Front-End Developer & Graphic Designer</title>
+  <!-- favicon -->
+    <link rel="shortcut icon" href="images/hamza.jpeg" type="image/x-icon">
+  <meta name="description"
+    content="Professional portfolio — Front-End Developer, Graphic Designer, SEO specialist. Fiverr gigs, services, portfolio and contact." />
+  <meta name="author" content="Hamza">
+
+  <!-- Fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Optional (used for extremely polished typed/reveal) -->
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js" defer></script>
+  <script src="https://unpkg.com/scrollreveal" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader" aria-hidden="true">
+    <div class="loader"></div>
+    <div class="preload-text">Loading portfolio...</div>
+  </div>
+
+  <!-- LIGHT LAYERS (animated lighting effects) -->
+  <div class="ambient-lights">
+    <span class="light l1"></span>
+    <span class="light l2"></span>
+    <span class="light l3"></span>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Hamza<span> Offical</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Portfolio</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme"><i class='bx bx-moon'></i></button>
+        <button id="burger" class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero section" id="home">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1 class="hero-title">Hi, I’m <strong>Hamza</strong><br>
+          <span class="typed-lines"
+            data-phrases='["Front-End Developer","Graphic Designer","SEO Specialist","Fiverr Pro"]'></span>
+        </h1>
+        <p class="lead">Aspiring software engineer, passionate about coding and problem-solving. Committed to learning,
+          adapting, and contributing to innovative tech solutions.</p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" href="#work">View Portfolio</a>
+          <a class="btn outline" href="#contact">Hire Me</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong class="count" data-target="947">0</strong><span>Projects</span></div>
+          <div><strong class="count" data-target="342">0</strong><span>Clients</span></div>
+          <div><strong class="count" data-target="5">0</strong><span>Years</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right glass">
+        <img src="images/hamza.jpeg" alt="Workspace">
+        <div class="stamp">Available<span> for work</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container about-inner">
+      <div class="about-media">
+        <img src="images/hamza.jpeg" alt="Portrait">
+      </div>
+      <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <p>Passionate first-year software engineering student dedicated to mastering the art of coding. Eager to explore
+          diverse facets of technology, from algorithm design to web development. Enthusiastic about problem-solving and
+          collaborating on innovative projects. Proficient in languages like Java and HTML / CSS / PHP. Constantly
+          seeking opportunities to expand my skills and contribute to the ever-evolving tech landscape. Adept at
+          adapting to new challenges, I aim to blend creativity with precision in crafting efficient software solutions.
+          Outside the digital realm, I enjoy staying updated on industry trends and fostering a collaborative learning
+          environment. Let's build the future together!</p>
+
+        <div class="chips">
+          <span class="chip"><i class='bx bx-code-alt'></i> WEB</span>
+          <span class="chip"><i class='bx bx-palette'></i> Branding · Logos</span>
+          <span class="chip"><i class='bx bx-search-alt-2'></i> SEO & Performance</span>
+          <span class="chip"><i class='bx bx-briefcase'></i> Fiverr & Freelance</span>
+        </div>
+
+        <div class="about-actions">
+          <a class="btn" href="#resume">See Resume</a>
+          <a class="btn outline" href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2>Services I <span>Offer</span></h2>
+      <div class="cards">
+        <article class="card hover-rise">
+          <i class='bx bx-code card-icon'></i>
+          <h3>Web & Apps</h3>
+          <p>HTML / CSS /JS FROUNT-END Developer.</p>
+        </article>
+
+        <article class="card hover-rise">
+          <i class='bx bx-palette card-icon'></i>
+          <h3>Brand Design</h3>
+          <p>Logos, identities, marketing art, packaging, and brand guides.</p>
+        </article>
+
+        <article class="card hover-rise">
+          <i class='bx bx-trending-up card-icon'></i>
+          <h3>SEO & Growth</h3>
+          <p>Technical audits, on-page SEO, performance tuning & analytics setup.</p>
+        </article>
+
+        <article class="card hover-rise">
+          <i class='bx bx-briefcase card-icon'></i>
+          <h3>Fiverr Consultancy</h3>
+          <p>Gig optimization, pricing, copy, delivery templates & Q/A guidelines.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="work" class="section work">
+    <div class="container">
+      <h2>Featured <span>Work</span></h2>
+
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="brand">Brand</button>
+        <button class="filter-btn" data-filter="seo">SEO</button>
+      </div>
+
+      <div class="grid portfolio-grid" id="portfolioGrid">
+        <!-- portfolio items (replace image URLs with your own) -->
+        <figure class="portfolio-item" data-cat="web" data-title="SaaS Dashboard" data-desc="Admin analytics dashboard."
+          data-img src="images/SaaS Dashboard.png"
+            alt="">
+          <img src="images/SaaS Dashboard.png"
+            alt="">
+          <figcaption><strong>SaaS Dashboard</strong><span> Web</span></figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-cat="brand" data-title="Brand System" data-desc="Logos and identity."
+          data-img src="images/hamza.jpeg"alt="">
+            
+          <img src="images/hamza.jpeg"
+            alt="">
+          <figcaption><strong>Brand System</strong><span> Brand</span></figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-cat="seo" data-title="E-commerce SEO" data-desc="SEO audit & fixes."
+          data-img src="images/Ecommerce-SEO.jpg"
+            alt="">
+          <img src="images/Ecommerce-SEO.jpg"
+            alt="">
+          <figcaption><strong>E-commerce SEO</strong><span> SEO</span></figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-cat="web" data-title="Marketing Site"
+          data-desc="Landing & conversion optimisation."
+          data-img src="images/Fast-wordpress-theme.jpg"
+            alt="">
+          <img src="images/Fast-wordpress-theme.jpg"
+            alt="">
+          <figcaption><strong>Marketing Site</strong><span> Web</span></figcaption>
+        </figure>
+
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <dialog id="lightbox" class="lightbox">
+      <button class="close" data-close aria-label="Close"><i class='bx bx-x'></i></button>
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-meta">
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+      </div>
+    </dialog>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section resume">
+    <div class="container">
+      <h2>Experience & <span>Education</span></h2>
+      <div class="timeline">
+        <div class="entry">
+          <time>2019 — Present</time>
+          <div class="entry-card">
+            <h3>Senior Front-End Engineer</h3>
+            <p>Led UI rewrites, component libraries, and performance initiatives.</p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <time>2020 — 2022</time>
+          <div class="entry-card">
+            <h3>Brand Designer (Freelance)</h3>
+            <p>Delivered identity systems for startups and SMBs.</p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <time>2016 — 2020</time>
+          <div class="entry-card">
+            <h3>BSc Software Engineering</h3>
+            <p>Specialized in web systems, HCI and scalable architectures.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2>What Clients <span>Say</span></h2>
+      <div class="testimonial-slider" id="testSlider">
+        <div class="slide card">
+          <p>“Hamza delivered an outstanding product—on time and on budget.”</p>
+          <h4>— Client A</h4>
+        </div>
+        <div class="slide card">
+          <p>“Conversion rates improved after the redesign.”</p>
+          <h4>— Client B</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container contact-inner">
+      <h2>Contact <span>Me</span></h2>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="card contact-form" novalidate>
+          <div class="row">
+            <input name="name" type="text" placeholder="Full name" required>
+            <input name="email" type="email" placeholder="Email address" required>
+          </div>
+          <input name="subject" type="text" placeholder="Subject" required>
+          <textarea name="message" rows="6" placeholder="Tell me about your project…" required></textarea>
+          <div class="row actions">
+            <button class="btn primary" type="submit">Send Message</button>
+            <div class="form-status" aria-live="polite"></div>
+          </div>
+        </form>
+
+        <aside class="card contact-info">
+          <h3>Contact Info</h3>
+          <p>Email: <a href="hamza1055207@gmail.com">hamza1055207@gmail.com</a></p>
+          <p>WhatsApp: <a href="https://wa.me/+923119513786">+923119513786</a></p>
+          <p>Location: Pakistan (Lahore Pakistan)</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> hamza 2025 All rights reserved.</p>
+      <a href="#home" id="backTop" class="back-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>
